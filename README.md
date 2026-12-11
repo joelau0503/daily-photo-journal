@@ -1,3 +1,7 @@
+<img width="3860" height="1910" alt="PixPin_2026-12-11_16-28-38" src="https://github.com/user-attachments/assets/be7d1d7c-3973-4337-b8df-19507748ec5c" />
+
+<img width="3858" height="1904" alt="PixPin_2026-12-11_16-29-52" src="https://github.com/user-attachments/assets/fdade14a-2f0b-4aae-9ef2-c3ba6ace408f" />
+
 # 每日图记
 
 每日图记的前后端分离项目。首页提供登录入口，超级管理员登录后可以管理管理员账号和普通账号。
