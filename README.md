@@ -1,6 +1,6 @@
 <img width="3860" height="1910" alt="PixPin_2026-12-11_16-28-38" src="https://github.com/user-attachments/assets/be7d1d7c-3973-4337-b8df-19507748ec5c" />
 
-![Uploading PixPin_2026-12-11_16-30-42.png…]()
+<img width="3860" height="1910" alt="PixPin_2026-12-11_16-31-32" src="https://github.com/user-attachments/assets/b5938c3d-ed57-40c9-ab3f-93a84c6529b4" />
 
 <img width="3858" height="1904" alt="PixPin_2026-12-11_16-29-52" src="https://github.com/user-attachments/assets/fdade14a-2f0b-4aae-9ef2-c3ba6ace408f" />
 
